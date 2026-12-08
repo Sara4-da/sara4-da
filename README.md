@@ -9,7 +9,7 @@ I'm a Computer Science student interested in software development, problem-solvi
 
 
 ## 💻 Technical Skills 
-- **Programming:** C++
+- **Programming:** C++(OOP)
 - (learning) PHP
 - **Web Development:** HTML, CSS, JavaScript (Learning)
 - **Database:** MySQL
