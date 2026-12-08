@@ -8,8 +8,7 @@ Welcome to my GitHub profile!
 I'm a Computer Science student interested in software development, problem-solving, Artificial Intelligence, and backend development.
 
 
-## 💻 Technical Skills
-
+## 💻 Technical Skills 
 - **Programming:** C++
 - (learning) PHP
 - **Web Development:** HTML, CSS, JavaScript (Learning)
