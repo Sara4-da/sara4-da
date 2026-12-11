@@ -3,8 +3,6 @@
 
 ### Computer Science Student | Aspiring Software Developer
 
-Welcome to my GitHub profile
-
 I'm a Computer Science student interested in software development, problem-solving, Artificial Intelligence, and backend development.
 
 
